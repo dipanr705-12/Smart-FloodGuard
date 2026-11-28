@@ -8,9 +8,19 @@
 
 **▶ [Click here to run the simulation on Wokwi](https://wokwi.com/projects/481951646102776833)**
 
-![Wokwi Simulation - DANGER State](wokwi_simulation.png)
+### 📸 Simulation Screenshots
 
-*Screenshot: Simulation running in DANGER state — Red LED active, buzzer sounding, OLED showing 82% water level, and rapid-rise warning triggered.*
+#### 1. SAFE State (Normal Water Level)
+🟢 *Green LED is active, water level at normal range (23.8%), OLED display monitors status.*
+![SAFE State](simulation_safe.png)
+
+#### 2. DANGER State (High Flood Level)
+🔴 *Red LED is active, buzzer alarmed, water level at dangerous range (88.6%).*
+![DANGER State](simulation_danger.png)
+
+#### 3. RAPID RISE Warning State
+⚠️ *Red LED active, rapid-rise alert triggered due to sudden surge in water level (100.0%).*
+![Rapid Rise Warning State](simulation_rapid_rise.png)
 
 ## 📋 Overview
 
