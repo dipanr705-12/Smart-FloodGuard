@@ -49,8 +49,10 @@ DHTesp dht;
 // ─── Water Level Configuration ─────────────────────────────
 // H = distance (cm) from sensor face to the bottom of the tank
 // (the "empty" reading). Adjust for your physical setup.
-const float SENSOR_HEIGHT_CM = 30.0;   // Distance sensor → tank bottom
-const float MAX_WATER_DEPTH  = 25.0;   // Usable water depth for 100%
+// NOTE: Wokwi HC-SR04 slider range is ~2–400 cm, default ~50 cm.
+//       Set SENSOR_HEIGHT to match so the slider produces real changes.
+const float SENSOR_HEIGHT_CM = 50.0;   // Distance sensor → tank bottom
+const float MAX_WATER_DEPTH  = 45.0;   // Usable water depth for 100%
 
 // ─── Alert Thresholds (percentage) ─────────────────────────
 const float THRESHOLD_WARNING = 40.0;  // ≥40% → WARNING
