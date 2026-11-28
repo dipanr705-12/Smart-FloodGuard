@@ -1,0 +1,14 @@
+[env]
+platform = espressif32
+board = esp32dev
+framework = arduino
+
+[dependencies]
+# Adafruit SSD1306 OLED driver
+adafruit/Adafruit SSD1306 = 2.5.9
+# Adafruit GFX core library
+adafruit/Adafruit GFX Library = 1.11.9
+# Adafruit BusIO (I2C/SPI helper)
+adafruit/Adafruit BusIO = 1.16.1
+# DHT sensor library for ESP32
+beegee-tokyo/DHTesp = 1.19.1
