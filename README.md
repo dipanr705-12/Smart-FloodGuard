@@ -2,6 +2,16 @@
 
 **ESP32-based water-level monitoring, rapid-rise detection, and emergency alerting.**
 
+[![Run on Wokwi](https://img.shields.io/badge/Simulate%20on-Wokwi-blue?logo=arduino&logoColor=white)](https://wokwi.com/projects/481951646102776833)
+
+## 🖥️ Live Simulation
+
+**▶ [Click here to run the simulation on Wokwi](https://wokwi.com/projects/481951646102776833)**
+
+![Wokwi Simulation - DANGER State](wokwi_simulation.png)
+
+*Screenshot: Simulation running in DANGER state — Red LED active, buzzer sounding, OLED showing 82% water level, and rapid-rise warning triggered.*
+
 ## 📋 Overview
 
 Smart FloodGuard is an IoT prototype that:
